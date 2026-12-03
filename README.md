@@ -6,7 +6,11 @@
 
 ## 查看
 
-[在线展示](https://fridge-buddy-dida-20261203.suedeflag17.chatgpt.site)（公开展示，无需登录即可访问）
+[GitHub Pages 在线预览](https://zhaizhiqiang1993-art.github.io/fridge-buddy-showcase/)（公开展示，无需登录即可访问）
+
+[备用展示地址](https://fridge-buddy-dida-20261203.suedeflag17.chatgpt.site)
+
+推送 `dist/` 中的更新到 `main` 分支后，GitHub Actions 会自动发布到 GitHub Pages；也可在 Actions 中手动运行 `Publish GitHub Pages`。
 
 `dist/index.html` 可直接在浏览器打开。也可在此目录运行：
 
